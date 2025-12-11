@@ -17,6 +17,10 @@ int main() {
   {
     printf ("PARABENS VOcÊ FOI APROVADO!");   // imprimindo o resultado
   }
-
+  else
+  {
+    printf ("Não foi dessa vez REPROVADO!");
+  }
+  
   return 0;
 }
